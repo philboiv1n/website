@@ -13,12 +13,15 @@
   <body>
     <header>
       <div id="header-content">
-        <div class="logo"><a href="/">Philippe Boivin</a></div>
+        <div class="header-top">
+          <div class="logo"><a href="/">Philippe Boivin</a></div>
+          <nav id="lang-switch" aria-label="Language switcher">
+            <button type="button" data-lang="fr" lang="fr" aria-label="Français">Fr</button>
+            <span class="lang-sep" aria-hidden="true">/</span>
+            <button type="button" data-lang="en" lang="en" aria-label="English" class="active">En</button>
+          </nav>
+        </div>
         <hr>
-        <nav id="lang-switch" aria-label="Language switcher">
-          <button type="button" data-lang="en" class="active">English</button>
-          <button type="button" data-lang="fr">Français</button>
-        </nav>
       </div>
     </header>
 
@@ -30,16 +33,10 @@
               <h1 class="lang-en">About</h1>
               <h1 class="lang-fr">À propos</h1>
               <p class="lang-en">
-              Professional in IT, web, and AI, based in Montréal, Canada. I specialize in solution architecture, web development, project management, delivery, and analysis, always with a focus on digital experiences that are simple, efficient, and accessible.
-              </p>
-              <p class="lang-en">
-              What interests me is interoperability, data governance and integrity, and bringing order to environments that have none.
+              IT Project Manager in Montreal. Solution architecture, software development and applied AI.
               </p>
               <p class="lang-fr">
-              Professionnel des technologies de l'information (TI), du web et de l'IA établi à Montréal, Canada. Je me spécialise en architecture de solutions, développement web, gestion de projets, livraison et analyse, toujours dans une optique d'expériences numériques simples, efficaces et accessibles.
-              </p>
-              <p class="lang-fr">
-              Je suis passionné par l'interopérabilité, par la gouvernance et l'intégrité des données, et par la mise en ordre d'environnements qui n'en ont pas.
+              Chargé de projets TI à Montréal. Architecture de solutions applicatives, développement logiciel et IA appliquée.
               </p>
           </div>
         </div>
@@ -48,53 +45,35 @@
         
         <div class="row">
             <div class="col">
-              <h1 class="lang-en">Projects</h1>
-              <h1 class="lang-fr">Projets</h1>
+              <h1 class="lang-en">Other Projects</h1>
+              <h1 class="lang-fr">Autres projets</h1>
                <ul>
-                 <li>
-                    <a href="https://pano.philboivin.com">Pano</a> :
-                    <span class="lang-en">A lightweight dashboard for monitoring live data streams made in Go.</span>
-                    <span class="lang-fr">Un tableau de bord pour surveiller des flux de données en temps réel, développé en Go.</span>
+                  <li>
+                    <a href="https://pano.philboivin.com">Pano</a><span class="lang-en">: A lightweight Go dashboard for monitoring live data streams.</span><span class="lang-fr">&nbsp;: Un tableau de bord pour surveiller des flux de données en temps réel, développé en Go.</span>
                   </li>
                   <li>
-                    <a href="https://github.com/philboiv1n/todolist">To-Do List</a> :
-                    <span class="lang-en">Simple multi-user to-do list built with plain PHP and SQLite.</span>
-                    <span class="lang-fr">Liste de tâches multi-utilisateur, développée en PHP et SQLite.</span>
-                  </li>
-                   <li>
-                    <a href="https://secure.philboivin.com">Secure</a> :
-                    <span class="lang-en">A single-page, client-side tool to secure (encrypt) and open (decrypt) files in the browser.</span>
-                    <span class="lang-fr">Un outil monopage, côté client, pour sécuriser (chiffrer) et ouvrir (déchiffrer) des fichiers dans le navigateur.</span>
+                    <a href="https://github.com/philboiv1n/todolist">To-Do List</a><span class="lang-en">: A simple multi-user to-do list built with plain PHP and SQLite.</span><span class="lang-fr">&nbsp;: Une liste de tâches multiutilisateur, développée en PHP et SQLite.</span>
                   </li>
                   <li>
-                    <a href="https://myetl.philboivin.com">MyETL</a> :
-                    <span class="lang-en">A simple, modular data pipeline in PHP.</span>
-                    <span class="lang-fr">Un pipeline de données simple et modulaire en PHP.</span>
+                    <a href="https://secure.philboivin.com">Secure</a><span class="lang-en">: A single-page, client-side tool to secure (encrypt) and open (decrypt) files in the browser.</span><span class="lang-fr">&nbsp;: Un outil monopage, côté client, pour sécuriser (chiffrer) et ouvrir (déchiffrer) des fichiers dans le navigateur.</span>
                   </li>
                   <li>
-                    <a href="https://github.com/philboiv1n/chip-8-python">Chip-8 Emulator</a> :
-                    <span class="lang-en">Basic Chip-8 emulator written in Python and running in Docker.</span>
-                    <span class="lang-fr">Émulateur Chip-8 de base écrit en Python et exécuté dans Docker.</span>
+                    <a href="https://myetl.philboivin.com">MyETL</a><span class="lang-en">: A simple, modular data pipeline in PHP.</span><span class="lang-fr">&nbsp;: Un pipeline de données simple et modulaire en PHP.</span>
                   </li>
                   <li>
-                    <a href="https://github.com/philboiv1n/django-poker">Django Poker</a> :
-                    <span class="lang-en">Multiplayer Texas Hold'em poker built with Django (Python) and Docker.</span>
-                    <span class="lang-fr">Jeu de poker Texas Holdem multijoueur développé avec Django (Python) et Docker.</span>
+                    <a href="https://github.com/philboiv1n/chip-8-python">Chip-8 Emulator</a><span class="lang-en">: A basic Chip-8 emulator written in Python and running in Docker.</span><span class="lang-fr">&nbsp;: Un émulateur Chip-8 de base écrit en Python et exécuté dans Docker.</span>
                   </li>
                   <li>
-                    <a href="/mf">Mystic Flight</a> :
-                    <span class="lang-en">Retro shoot 'em up built in AssemblyScript and WebAssembly (WASM-4).</span>
-                    <span class="lang-fr">Shoot 'em up rétro développé en AssemblyScript et WebAssembly (WASM-4).</span>
+                    <a href="https://github.com/philboiv1n/django-poker">Django Poker</a><span class="lang-en">: A multiplayer Texas Hold'em poker game built with Django (Python) and Docker.</span><span class="lang-fr">&nbsp;: Un jeu de poker Texas Hold'em multijoueur développé avec Django (Python) et Docker.</span>
                   </li>
                   <li>
-                    <a href="https://github.com/philboiv1n">Github</a> :
-                    <span class="lang-en">Other software programming projects.</span>
-                    <span class="lang-fr">Autres projets logiciels et expérimentations.</span>
+                    <a href="/mf">Mystic Flight</a><span class="lang-en">: A retro shoot 'em up built in AssemblyScript and WebAssembly (WASM-4).</span><span class="lang-fr">&nbsp;: Un shoot 'em up rétro développé en AssemblyScript et WebAssembly (WASM-4).</span>
                   </li>
                   <li>
-                    <a href="/fr/photos.html">Photos</a> :
-                    <span class="lang-en">Archives.</span>
-                    <span class="lang-fr">Archives.</span>
+                    <a href="https://github.com/philboiv1n">GitHub</a><span class="lang-en">: Other software projects and experiments.</span><span class="lang-fr">&nbsp;: Autres projets logiciels et expérimentations.</span>
+                  </li>
+                  <li>
+                    <a href="/fr/photos.html">Photos</a><span class="lang-en">: Archives.</span><span class="lang-fr">&nbsp;: Archives.</span>
                   </li>
                </ul>
             </div>
@@ -114,7 +93,7 @@
               </p>
 
               <p class="lang-fr">
-                La meilleure façon de me contacter est via
+                La façon la plus simple de me contacter est via
                 <a href="https://www.linkedin.com/in/philboivin/" target="_blank" rel="noopener">LinkedIn</a>.
               </p>
             </div>

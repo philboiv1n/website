@@ -7,11 +7,11 @@
   --content-width-mobile: 88%;
 
   --text-font-size: 1em;
-  --logo-font-size: 1.4em;
+  --logo-font-size: 1.3em;
   --form-font-size: 1em;
-  --h1-font-size: 1.3em;
-  --h2-font-size: 1.2em;
-  --h3-font-size: 1.1em;
+  --h1-font-size: 1.2em;
+  --h2-font-size: 1.1em;
+  --h3-font-size: 1.0em;
   --footer-font-size: 1.0em;
 
   --form-border-color: #ddd;
@@ -20,7 +20,7 @@
 
   --color-body-bg: #f7f9f9 ;
   --color-body-txt: #000;
-  --color-body-a: #000;
+  --color-body-a: #1a3a8f;
   --color-sub-menu-li: #333;
   --color-sub-menu-border: #ccc;
   --color-sub-menu-a-hover: #888;
@@ -58,7 +58,7 @@ body {
 
 h1 {
   font-size: var(--h1-font-size);
-  margin: 14px 0;
+  /* margin: 12px 0; */
   font-family: var(--h-font);
   font-weight: normal;
 } 
@@ -100,10 +100,11 @@ main {
 }
 main p {
   line-height: 1.4;
-  margin: 15px 0;
+  margin: 8px 0;
 }
 ul {
   padding: 0 0 0 15px;
+  margin-top: 10px;
 }
 li {
   padding: 3px 0;
@@ -138,6 +139,7 @@ header {
   font-weight: 400;
 }
 .logo a {
+  color: var(--color-body-txt);
   text-decoration: none;
 }
 
@@ -182,7 +184,7 @@ header {
 
 .row {
   display: flex;
-  padding: 25px 0;
+  padding: 12px 0 30px 0;
 }
 .col {
   flex: 70%;
@@ -239,22 +241,49 @@ header {
 }
 
 
+.header-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0 16px;
+}
+
+#lang-switch {
+  font-size: 1rem;
+  white-space: nowrap;
+  /* Cancel the last button's padding so "En" lines up with the content edge */
+  margin-right: -0.375em;
+}
+
+/* Inactive language behaves like a regular link: underlined, no underline on hover */
 #lang-switch button {
+  font: inherit;
+  letter-spacing: inherit;
   color: var(--color-body-a);
   border: none;
   background: transparent;
   cursor: pointer;
-  font-size: 1.0rem;
-  padding: 0.2rem 0.5rem 0 0 ;
+  /* Padding enlarges the tap target (>= 24x24px, WCAG 2.5.8) without changing the look */
+  padding: 0.25em 0.375em;
+  text-decoration: underline;
 }
 
-#lang-switch button.active {
-  text-decoration: underline;
+#lang-switch button:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
 }
 
 #lang-switch button:hover {
   text-decoration: none;
 }
+
+/* Current language is plain text, not a link */
+#lang-switch button.active {
+  text-decoration: none;
+  cursor: default;
+}
+
 
 footer {
   z-index: 0;
